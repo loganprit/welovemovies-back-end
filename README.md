@@ -64,4 +64,4 @@ _Detailed view of a movie including reviews and showtimes._
 
 Visit the frontend repo [here](https://github.com/loganprit/welovemovies-front-end).
 
-Visit the live application [here](https://welovemovies-front-end-ribo.onrender.com/).
+The live demo was hosted on Render and has been taken down.
